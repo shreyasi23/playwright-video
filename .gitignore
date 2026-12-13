@@ -1,0 +1,5 @@
+node_modules
+data
+profiles
+.env
+examples/video.mp4

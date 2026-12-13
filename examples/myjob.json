@@ -1,0 +1,8 @@
+{
+  "scenes": [
+    { "type": "screenshot", "url": "https://sauce-demo.myshopify.com", "durationSec": 4, "caption": "Home page",
+      "narration": { "text": "This is the home page." } },
+    { "type": "recording", "caption": "Scrolling the page",
+      "actions": [ { "type": "scroll", "y": 600, "durationMs": 2000 } ] }
+  ]
+}

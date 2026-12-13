@@ -1,0 +1,15 @@
+{
+  "scenes": [
+    { "type": "recording", "url": "https://www.flipkart.com", "caption": "Searching Flipkart for ribbon",
+      "setup": [
+        { "type": "press", "key": "Escape" }
+      ],
+      "actions": [
+        { "type": "type", "selector": "input[name='q'] >> nth=0", "value": "ribbon", "delayMs": 150 },
+        { "type": "press", "key": "Enter" },
+        { "type": "wait", "ms": 3000 },
+        { "type": "scroll", "y": 600, "durationMs": 2000 }
+      ] },
+    { "type": "screenshot", "caption": "Search results for ribbon", "durationSec": 4 }
+  ]
+}

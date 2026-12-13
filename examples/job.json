@@ -1,0 +1,18 @@
+{
+  "viewport": { "width": 1280, "height": 720 },
+  "scenes": [
+    {
+      "type": "screenshot",
+      "url": "https://example.com",
+      "caption": "Start on the home page",
+      "narration": { "text": "This is the example home page." },
+      "zoom": { "selector": "h1", "scale": 1.6 }
+    },
+    {
+      "type": "recording",
+      "caption": "Follow the link",
+      "actions": [{ "type": "click", "selector": "a" }, { "type": "wait", "ms": 1500 }]
+    }
+  ],
+  "transition": { "type": "fade", "durationSec": 0.5 }
+}
